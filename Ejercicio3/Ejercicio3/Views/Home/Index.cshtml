@@ -1,0 +1,14 @@
+﻿@{
+    ViewData["Title"] = "Inicio";
+}
+
+<h2>Hola, son las @ViewBag.Hora</h2>
+
+@if (ViewBag.EsMediodia == "Sí")
+{
+    <p>¡Ya ha pasado el mediodía!</p>
+}
+else
+{
+    <p>Aún no ha pasado el mediodía.</p>
+}
